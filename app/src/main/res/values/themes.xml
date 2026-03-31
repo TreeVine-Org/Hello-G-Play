@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TreeVineLife" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/treevine_green</item>
+        <item name="colorPrimaryVariant">@color/treevine_green_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/treevine_green_light</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/treevine_green_dark</item>
+        <item name="android:navigationBarColor">@color/treevine_green_dark</item>
+        <item name="android:windowBackground">@color/treevine_green</item>
+    </style>
+</resources>
