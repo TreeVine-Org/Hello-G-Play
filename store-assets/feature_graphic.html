@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    width: 1024px;
+    height: 500px;
+    overflow: hidden;
+    background: #fff;
+    font-family: 'Segoe UI', Arial, sans-serif;
+  }
+
+  .container {
+    width: 1024px;
+    height: 500px;
+    display: flex;
+    position: relative;
+    background: #f8f8f6;
+  }
+
+  /* LEFT — product image */
+  .left {
+    width: 520px;
+    height: 500px;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .left img {
+    width: 110%;
+    height: 110%;
+    object-fit: cover;
+    object-position: left center;
+    margin-left: -20px;
+    margin-top: -20px;
+  }
+
+  /* soft fade from image into right panel */
+  .left::after {
+    content: '';
+    position: absolute;
+    top: 0; right: 0;
+    width: 120px;
+    height: 100%;
+    background: linear-gradient(to right, transparent, #f8f8f6);
+  }
+
+  /* RIGHT — branding */
+  .right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px 48px 40px 24px;
+    background: #f8f8f6;
+  }
+
+  .logo-mark {
+    width: 48px;
+    height: 48px;
+    background: #2E7D32;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+  }
+
+  .logo-mark svg {
+    width: 30px;
+    height: 30px;
+  }
+
+  .app-name {
+    font-size: 42px;
+    font-weight: 800;
+    color: #1B5E20;
+    line-height: 1;
+    letter-spacing: -1px;
+    margin-bottom: 6px;
+  }
+
+  .app-name span {
+    color: #4CAF50;
+  }
+
+  .tagline {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.5;
+    margin-bottom: 28px;
+    max-width: 320px;
+  }
+
+  .pill-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .pill {
+    background: #E8F5E9;
+    color: #2E7D32;
+    border-radius: 20px;
+    padding: 6px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+  }
+
+  .play-badge {
+    margin-top: 28px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .play-badge img {
+    height: 36px;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- LEFT: product photo — save your image as product.jpg in this folder -->
+  <div class="left">
+    <img src="product.jpg" alt="TreeVine Life product" />
+  </div>
+
+  <!-- RIGHT: branding -->
+  <div class="right">
+
+    <div class="logo-mark">
+      <svg viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- trunk -->
+        <rect x="13" y="19" width="4" height="8" fill="white"/>
+        <!-- canopy -->
+        <ellipse cx="15" cy="13" rx="9" ry="8" fill="white" opacity="0.95"/>
+        <!-- left sub-canopy -->
+        <ellipse cx="8" cy="15" rx="5" ry="4.5" fill="white" opacity="0.7"/>
+        <!-- right sub-canopy -->
+        <ellipse cx="22" cy="15" rx="5" ry="4.5" fill="white" opacity="0.7"/>
+      </svg>
+    </div>
+
+    <div class="app-name">TreeVine <span>Life</span></div>
+
+    <div class="tagline">
+      Technology, care, and innovation — all in one place.
+      Shop smarter. Live better.
+    </div>
+
+    <div class="pill-row">
+      <div class="pill">Smart Shopping</div>
+      <div class="pill">AI-Powered</div>
+      <div class="pill">Curated Products</div>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>
